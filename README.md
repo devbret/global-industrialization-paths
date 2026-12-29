@@ -42,7 +42,7 @@ Below are the required software programs and instructions for installing and usi
 
 10. Rename the newly added `.csv` file to `data.csv`
 
-11. Process the raw data: `python3 app.py`
+11. Process the raw data: `python3 -m py`
 
 12. Launch an HTTP server: `python3 -m http.server`
 
